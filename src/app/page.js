@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { Sparkles, Shield, Cpu, ArrowRight, GraduationCap, Terminal } from 'lucide-react'
+import { Sparkles, Shield, Cpu, ArrowRight, GraduationCap, Building2, Terminal } from 'lucide-react';
 
 export default function MarketingLandingPage() {
   return (
